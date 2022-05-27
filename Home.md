@@ -1,5 +1,3 @@
-##### Welcome to the heinhtetnwyoma.github.io wiki!
-
 # Add a project in Sonarqube Manually
 
 #### Step 1: Create the new project in Sonarqube
